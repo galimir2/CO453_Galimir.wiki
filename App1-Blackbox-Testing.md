@@ -45,18 +45,18 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 feet | ok |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 feet | ok |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 miles | ok |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 miles | ok |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 metres | ok |
+| 06 | Miles to Metres | miles = 1.0 | 3218.69 | 1609.34 metres | Calculation was accurate, wrong expected result. |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | ok |
+| 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0000062137273664 miles | ok |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 feet | ok |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 feet | ok |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1 | ok |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2 | ok |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -66,8 +66,8 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Can make the final result to get rounded to the nearest hundredths decimal.
+2. Show an error message when the input Unit has been entered wrongly.
+3. Make it so the user can type 1,2 or 3 instead of the full unit name, so less errors occur.
+4. Set a maximum and minimum number that could be entered by the user.
+5. Could add a menu to make the selection of what conversion the user wants to make easier.
