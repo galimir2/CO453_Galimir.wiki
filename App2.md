@@ -85,4 +85,4 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. Round up the answer as it gives up very big number.
 3. Add diet suggestion for each of the different weight categories.
 4. Add more information about the different weight categories.
-5. Improvement, Extension or limitation
+5. Chose gender between Male or Female.
