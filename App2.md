@@ -57,22 +57,22 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 02 | Select Imperial | imperial | Should tell you to enter stones, pounds and inches | tells you to enter stones, pounds and inches | ok |
 | 03 | Calculate metric | 50kg and 190cm | BMI 13.850415512465373 | 13.850415512465373 | ok |
 | 04 | Calculate metric 2 | 90kg and 190cm | BMI 24.93074792243767 | 24.93074792243767 | ok |
-| 05 | Underweight | 50kg and 190cm | "You are underweight!" | "You are underweight!" | ok |
-| 06 | Overweight | 90kg and 190cm | "You are overweight!" | "You are overweight!" | ok |
-| 07 | Normal weight | 80kg and 190cm | "You are healthy and you are in the normal range!" | "You are healthy and you are in the normal range!" | ok |
-| 08 | Obese level 1 | 100kg and 180cm | "You are obese level 1!" | "You are obese level 1!" | ok |
-| 09 | Obese level 2 | 100kg and 160cm | "You are obese level 2!" | "You are obese level 2!" | ok |
-| 10 | Obese level 3 | 120kg and 150cm | "You are obese level 3!" | "You are obese level 3!" | ok |
-| 11 |  |  |  |  | ok |
-| 12 |  |  |  |  | ok |
-| 13 |  |  |  |  | ok |
-| 14 |  |  |  |  | ok |
-| 15 |  |  |  |  | ok |
-| 16 |  |  |  |  | ok |
-| 17 |  |  |  |  | ok |
-| 18 |  |  |  |  | ok |
-| 19 |  |  |  |  | ok |
-| 20 |  |  |  |  | ok |
+| 05 | Metric Underweight | 50kg and 190cm | "You are underweight!" | "You are underweight!" | ok |
+| 06 | Metric Overweight | 90kg and 190cm | "You are overweight!" | "You are overweight!" | ok |
+| 07 | Metric Normal weight | 80kg and 190cm | "You are healthy and you are in the normal range!" | "You are healthy and you are in the normal range!" | ok |
+| 08 | Metric Obese level 1 | 100kg and 180cm | "You are obese level 1!" | "You are obese level 1!" | ok |
+| 09 | Metric Obese level 2 | 100kg and 160cm | "You are obese level 2!" | "You are obese level 2!" | ok |
+| 10 | Metric Obese level 3 | 120kg and 150cm | "You are obese level 3!" | "You are obese level 3!" | ok |
+| 11 | Imperial Normal weight | 11 stones, 4 pounds, 6 feet and 2 inches | BMI 20.283783783783782 normal range | BMI 20.283783783783782 normal range | ok |
+| 12 | Imperial Obese Level 1 | 14 stones, 7 pounds, 5 feet and 4 inches | BMI 34.841064453125 obese level 1 range | BMI 34.841064453125 obese level 1 range | ok |
+| 13 | Imperial Underweight |  |  |  | ok |
+| 14 | Imperial Obese Level 2 | 14 stones, 10 pounds, 5 feet and 2 inches | BMI 37.67377731529657 obese level 2 range | BMI 37.67377731529657 obese level 2 range | ok |
+| 15 | Imperial Obese Level 3 | 20 stones, 11 pounds, 5 feet and 2 inches | BMI 53.2187825182102 obese level 3 range | BMI 53.2187825182102 obese level 3 range | ok |
+| 16 | Imperial Overweight | 14 stones, 4 pounds, 6 feet and 0 inches | BMI 27.121913580246915 overweight | BMI 27.121913580246915 overweight | ok |
+| 17 | Heading prints out | Run the app | "BMI calculator By Galimir Bozmarov" | "BMI calculator By Galimir Bozmarov" | ok |
+| 18 | Test for Decimal number input | 50.5kg and 190.5cm | BMI 13.91558338672233 Underweight | BMI 13.91558338672233 Underweight | ok |
+| 19 | Capital letters input for Metric | METRIC | Should ask to enter KGs | Asks to input KGs | ok |
+| 20 | Capital letters input for Imperial | IMPERIAL | Should ask to enter Stones | Asks to input Stones | ok |
 | 21 |  |  |  |  | ok |
 | 22 |  |  |  |  | ok |
 | 23 |  |  |  |  | ok |
@@ -81,8 +81,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
+1. Add a menu for the user to chose metric or imperial.
+2. Round up the answer as it gives up very big number.
+3. Add diet suggestion for each of the different weight categories.
+4. Add more information about the different weight categories.
 5. Improvement, Extension or limitation
