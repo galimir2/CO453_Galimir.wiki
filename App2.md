@@ -51,7 +51,33 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Select Metric | metric | Should tell you to enter KGs and CMs | Enter KGs and after CMs | ok |
+| 02 | Select Imperial | imperial |  |  | ok |
+| 03 |  |  |  |  | ok |
+| 04 |  |  |  |  | ok |
+| 05 |  |  |  |  | ok |
+| 06 |  |  |  |  | ok |
+| 07 |  |  |  |  | ok |
+| 08 |  |  |  |  | ok |
+| 09 |  |  |  |  | ok |
+| 10 |  |  |  |  | ok |
+| 11 |  |  |  |  | ok |
+| 12 |  |  |  |  | ok |
+| 13 |  |  |  |  | ok |
+| 14 |  |  |  |  | ok |
+| 15 |  |  |  |  | ok |
+| 16 |  |  |  |  | ok |
+| 17 |  |  |  |  | ok |
+| 18 |  |  |  |  | ok |
+| 19 |  |  |  |  | ok |
+| 20 |  |  |  |  | ok |
+| 21 |  |  |  |  | ok |
+| 22 |  |  |  |  | ok |
+| 23 |  |  |  |  | ok |
+| 24 |  |  |  |  | ok |
+   
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
