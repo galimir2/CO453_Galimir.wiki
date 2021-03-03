@@ -54,15 +54,15 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Select Metric | metric | Should tell you to enter KGs and CMs | Enter KGs and after CMs | ok |
-| 02 | Select Imperial | imperial |  |  | ok |
-| 03 |  |  |  |  | ok |
-| 04 |  |  |  |  | ok |
-| 05 |  |  |  |  | ok |
-| 06 |  |  |  |  | ok |
-| 07 |  |  |  |  | ok |
-| 08 |  |  |  |  | ok |
-| 09 |  |  |  |  | ok |
-| 10 |  |  |  |  | ok |
+| 02 | Select Imperial | imperial | Should tell you to enter stones, pounds and inches | tells you to enter stones, pounds and inches | ok |
+| 03 | Calculate metric | 50kg and 190cm | BMI 13.850415512465373 | 13.850415512465373 | ok |
+| 04 | Calculate metric 2 | 90kg and 190cm | BMI 24.93074792243767 | 24.93074792243767 | ok |
+| 05 | Underweight | 50kg and 190cm | "You are underweight!" | "You are underweight!" | ok |
+| 06 | Overweight | 90kg and 190cm | "You are overweight!" | "You are overweight!" | ok |
+| 07 | Normal weight | 80kg and 190cm | "You are healthy and you are in the normal range!" | "You are healthy and you are in the normal range!" | ok |
+| 08 | Obese level 1 | 100kg and 180cm | "You are obese level 1!" | "You are obese level 1!" | ok |
+| 09 | Obese level 2 | 100kg and 160cm | "You are obese level 2!" | "You are obese level 2!" | ok |
+| 10 | Obese level 3 | 120kg and 150cm | "You are obese level 3!" | "You are obese level 3!" | ok |
 | 11 |  |  |  |  | ok |
 | 12 |  |  |  |  | ok |
 | 13 |  |  |  |  | ok |
