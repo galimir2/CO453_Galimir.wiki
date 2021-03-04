@@ -65,7 +65,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 10 | Metric Obese level 3 | 120kg and 150cm | "You are obese level 3!" | "You are obese level 3!" | ok |
 | 11 | Imperial Normal weight | 11 stones, 4 pounds, 6 feet and 2 inches | BMI 20.283783783783782 normal range | BMI 20.283783783783782 normal range | ok |
 | 12 | Imperial Obese Level 1 | 14 stones, 7 pounds, 5 feet and 4 inches | BMI 34.841064453125 obese level 1 range | BMI 34.841064453125 obese level 1 range | ok |
-| 13 | Imperial Underweight |  |  |  | ok |
+| 13 | Imperial Underweight | 6 stones, 2 pounds, 6 feet and 2 inches | BMI 11.04054054054054 underweight | BMI 11.04054054054054 underweight | ok |
 | 14 | Imperial Obese Level 2 | 14 stones, 10 pounds, 5 feet and 2 inches | BMI 37.67377731529657 obese level 2 range | BMI 37.67377731529657 obese level 2 range | ok |
 | 15 | Imperial Obese Level 3 | 20 stones, 11 pounds, 5 feet and 2 inches | BMI 53.2187825182102 obese level 3 range | BMI 53.2187825182102 obese level 3 range | ok |
 | 16 | Imperial Overweight | 14 stones, 4 pounds, 6 feet and 0 inches | BMI 27.121913580246915 overweight | BMI 27.121913580246915 overweight | ok |
