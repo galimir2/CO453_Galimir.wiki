@@ -50,7 +50,7 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 03 | Feet to Miles | feet = 5280 | 1.0 | 1 miles | ok |
 | 04 | Feet to Miles | feet = 10560 | 2.0 | 2 miles | ok |
 | 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 metres | ok |
-| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 1609.34 metres | Calculation was accurate, wrong expected result. |
+| 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.69 metres | Calculation was accurate, wrong expected result. |
 | 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | ok |
 | 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0000062137273664 miles | ok |
 | 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 feet | ok |
