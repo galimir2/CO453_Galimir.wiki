@@ -32,15 +32,15 @@ The first version of this application will allow a tutor to enter a single mark 
 | 01 | Input marks | 10 | 10 marks input for Galimir | input the marks and moved to the next student | ok |
 | 02 | Output all marks | 10 | outputs marks for all students | output marks for all students, Galimir has 10 marks | ok |
 | 03 | Calculate mean | 10,20,30,40,50,60,70,80,90,100 | mean should be 55 | 55 | ok |
-| 04 | Output lowest mark |  |  |  | ok |
-| 05 | Output highest mark |  |  |  | ok |
-| 06 | Output mean mark |  |  |  | ok |
-| 07 |  |  |  |  | ok |
-| 08 |  |  |  |  | ok |
-| 09 |  |  |  |  | ok |
-| 10 |  |  |  |  | ok |
-| 11 |  |  |  |  | ok |
-| 12 |  |  |  |  | ok |
+| 04 | Output lowest mark | 10 | Lowest mark is 10 | Lowest mark is 10 | ok |
+| 05 | Output highest mark | 100 | Highest mark is 100 | Highest mark is 100 | ok |
+| 06 | Output mean mark | 10,20,30,40,50,60,70,80,90,100 | The mean mark is 55 | The mean mark is 55 | ok |
+| 07 | Calculate % for grade F | 3 | 30% | 30% | ok |
+| 08 | Calculate % for grade D | 1 | 10% | 10% | ok |
+| 09 | Calculate % for grade C | 1 | 10% | 10% | ok |
+| 10 | Calculate % for grade B | 1 | 10% | 10% | ok |
+| 11 | Calculate % for grade A | 4 | 40% | 10% | ok |
+| 12 | Output Heading | Output Heading | Student Marks by Galimir Bozmarov | Student Marks by Galimir Bozmarov | ok |
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
