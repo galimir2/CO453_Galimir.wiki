@@ -25,7 +25,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Class Diagram](https://github.com/galimir2/CO453_Galimir/blob/master/ConsoleAppProject/App03/UML%20Class%20Diagram.PNG)
 ## Testing
 ### Example Screen Shots (36 Marks)
-*Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
+![Testing Screenshot](https://github.com/galimir2/CO453_Galimir/blob/master/ConsoleAppProject/App03/Testing.PNG)
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
