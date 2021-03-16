@@ -30,8 +30,9 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Create a menu for easier use.
+2. Do all the functions separately.
+3. Make the app show which students have achieved the highest and the lowest grades.
+4. The app calculates the mean, lowest and highest grades, and marks for all the students. 
+Making it to do it for each student will be better.
+5. Implement search function to find the mark of student by searching their name.
