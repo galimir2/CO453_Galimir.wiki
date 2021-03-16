@@ -27,7 +27,21 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Example Screen Shots (36 Marks)
 ![Testing Screenshot](https://github.com/galimir2/CO453_Galimir/blob/master/ConsoleAppProject/App03/Testing.PNG)
 ### Results of Unit Testing (44 Marks)
-*Unit testing screen shot to be inserted by the student*
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Input marks | 10 | 10 marks input for Galimir | input the marks and moved to the next student | ok |
+| 02 | Output all marks | 10 | outputs marks for all students | output marks for all students, Galimir has 10 marks | ok |
+| 03 | Calculate mean | 10,20,30,40,50,60,70,80,90,100 | mean should be 55 | 55 | ok |
+| 04 | Output lowest mark |  |  |  | ok |
+| 05 | Output highest mark |  |  |  | ok |
+| 06 | Output mean mark |  |  |  | ok |
+| 07 |  |  |  |  | ok |
+| 08 |  |  |  |  | ok |
+| 09 |  |  |  |  | ok |
+| 10 |  |  |  |  | ok |
+| 11 |  |  |  |  | ok |
+| 12 |  |  |  |  | ok |
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Create a menu for easier use.
