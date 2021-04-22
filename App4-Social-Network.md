@@ -26,9 +26,16 @@ The user can:-
 *to be inserted by the student*
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/galimir2/CO453_Galimir/blob/master/ConsoleAppProject/Images/App%204%20UML%20Class%20Diagram.PNG)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+![Test1](https://github.com/galimir2/CO453_Galimir/blob/master/ConsoleAppProject/Images/Test%201%20app4.PNG)
+![Test2](https://github.com/galimir2/CO453_Galimir/blob/master/ConsoleAppProject/Images/Test%202%20app4.PNG)
+![Test3](https://github.com/galimir2/CO453_Galimir/blob/master/ConsoleAppProject/Images/Test%203%20app4.PNG)
+![Test4](https://github.com/galimir2/CO453_Galimir/blob/master/ConsoleAppProject/Images/test%204%20app4.PNG)
+![Test5](https://github.com/galimir2/CO453_Galimir/blob/master/ConsoleAppProject/Images/test%205%20app4.PNG)
+![Test6](https://github.com/galimir2/CO453_Galimir/blob/master/ConsoleAppProject/Images/test%206%20app4.PNG)
+![Test7](https://github.com/galimir2/CO453_Galimir/blob/master/ConsoleAppProject/Images/test%207%20app4.PNG)
+![Test8](https://github.com/galimir2/CO453_Galimir/blob/master/ConsoleAppProject/Images/test%208%20app4.PNG)
 ### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
